@@ -1,0 +1,16 @@
+---
+title: How this site works
+date: 2026-12-28
+description: GitHub holds the writing. Vercel builds and hosts the pages.
+---
+
+The source for this blog lives on GitHub under [LeoHunterSlays/blog](https://github.com/LeoHunterSlays/blog). Each post is a Markdown file with a little metadata at the top.
+
+When a change lands on `main`, Vercel builds the Next.js app and updates the live site. Pull requests get their own preview URL, which is a useful place to read a draft in the browser before merging.
+
+The public pages are:
+
+- `/` for the post list
+- `/blog/[slug]` for a single post
+- `/about` for a short note about the site
+- `/rss.xml` for the feed
