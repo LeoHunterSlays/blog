@@ -1,34 +1,25 @@
-# blog
+# Leo
 
-Personal site for [LeoHunterSlays](https://github.com/LeoHunterSlays). For blogging mainly, and potentially beyond.
+This is Leo’s personal blog: [https://blog-leo-is-back.vercel.app](https://blog-leo-is-back.vercel.app)
 
-## Local development
+It is a place for writing, mainly, and maybe more later. The GitHub home for the project is [LeoHunterSlays/blog](https://github.com/LeoHunterSlays/blog).
+
+## What’s on the site
+
+- The homepage lists the posts
+- Each post has its own page
+- About is a short note about the site
+- RSS is a feed for people who follow blogs that way
+
+## How new writing shows up
+
+A post is a file in this repository. When that change lands on the main branch, the live site updates.
+
+## If you want to run it locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
-
-## Writing a post
-
-Add an `.mdx` file in `content/posts`:
-
-```mdx
----
-title: A new note
-date: 2026-12-29
-description: One sentence about the post.
----
-
-Write the post here.
-```
-
-Set `draft: true` to keep a post off the production site. Drafts still show up in local development.
-
-## Deploy
-
-Import [LeoHunterSlays/blog](https://github.com/LeoHunterSlays/blog) into Vercel while signed in with the same GitHub account. After the first deploy, set `NEXT_PUBLIC_SITE_URL` to the production URL.
-
-Pushes to `main` publish the site. Pull requests get preview URLs.
+Then open [http://localhost:3000](http://localhost:3000).
